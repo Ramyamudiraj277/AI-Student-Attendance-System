@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Attendance Analysis</title>
+</head>
+<body>
+    <h1>AI Attendance Analysis</h1>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Name</th>
+            <th>Roll Number</th>
+            <th>Attendance Percentage</th>
+            <th>Analysis</th>
+        </tr>
+
+        {% for student in results %}
+        <tr>
+            <td>{{ student.name }}</td>
+            <td>{{ student.roll }}</td>
+            <td>{{ student.percentage }}%</td>
+            <td>{{ student.status }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <br>
+    <a href="/dashboard">Back to Dashboard</a>
+</body>
+</html>
